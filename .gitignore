@@ -1,0 +1,11 @@
+# Ignore everything by default
+*
+
+# Keep directories traversable so nested .md files are found
+!*/
+
+# Allow only Markdown files
+!*.md
+
+# Keep the .gitignore itself tracked
+!.gitignore
