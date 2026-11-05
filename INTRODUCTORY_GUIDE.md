@@ -1,7 +1,5 @@
 # UCL GPU Lab Machines Guide
 
-## Start here
-
 You will do 8 things:
 
 1. **Look** at what the lab offers.
